@@ -1,0 +1,162 @@
+[
+  {
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "quantity": 60
+  },
+  {
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "quantity": 25
+  },
+  {
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Казань",
+    "quantity": 10
+  },
+  {
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Краснодар",
+    "quantity": 0
+  },
+  {
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "quantity": 70
+  },
+  {
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "quantity": 40
+  },
+  {
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "quantity": 20
+  },
+  {
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Краснодар",
+    "quantity": 15
+  },
+  {
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "quantity": 30
+  },
+  {
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Электросталь",
+    "quantity": 12
+  },
+  {
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Казань",
+    "quantity": 6
+  },
+  {
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Краснодар",
+    "quantity": 0
+  },
+  {
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Коледино",
+    "quantity": 80
+  },
+  {
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Электросталь",
+    "quantity": 35
+  },
+  {
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Казань",
+    "quantity": 25
+  },
+  {
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Краснодар",
+    "quantity": 20
+  },
+  {
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Коледино",
+    "quantity": 20
+  },
+  {
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Электросталь",
+    "quantity": 10
+  },
+  {
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Казань",
+    "quantity": 5
+  },
+  {
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Краснодар",
+    "quantity": 3
+  },
+  {
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Коледино",
+    "quantity": 15
+  },
+  {
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Электросталь",
+    "quantity": 8
+  },
+  {
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Казань",
+    "quantity": 4
+  },
+  {
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Краснодар",
+    "quantity": 2
+  },
+  {
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Коледино",
+    "quantity": 45
+  },
+  {
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Электросталь",
+    "quantity": 20
+  },
+  {
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Казань",
+    "quantity": 10
+  },
+  {
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Краснодар",
+    "quantity": 5
+  },
+  {
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Коледино",
+    "quantity": 4
+  },
+  {
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Электросталь",
+    "quantity": 2
+  },
+  {
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Казань",
+    "quantity": 0
+  },
+  {
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Краснодар",
+    "quantity": 0
+  }
+]

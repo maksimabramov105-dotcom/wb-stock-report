@@ -1,0 +1,1298 @@
+[
+  {
+    "saleID": "S900005",
+    "srid": "ord-100010",
+    "date": "2026-11-24T06:28:39",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900033",
+    "srid": "ord-100048",
+    "date": "2026-11-24T07:27:27",
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3843.0,
+    "forPay": 2882.25
+  },
+  {
+    "saleID": "S900036",
+    "srid": "ord-100051",
+    "date": "2026-11-24T10:16:59",
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4119.5,
+    "forPay": 3089.62
+  },
+  {
+    "saleID": "S900018",
+    "srid": "ord-100030",
+    "date": "2026-11-24T14:17:11",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3893.5,
+    "forPay": 2920.12
+  },
+  {
+    "saleID": "R900212",
+    "srid": "ord-100051",
+    "date": "2026-11-24T17:16:59",
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": -4119.5,
+    "forPay": -3089.62
+  },
+  {
+    "saleID": "R900213",
+    "srid": "ord-100030",
+    "date": "2026-11-24T18:17:11",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": -3893.5,
+    "forPay": -2920.12
+  },
+  {
+    "saleID": "S900017",
+    "srid": "ord-100029",
+    "date": "2026-11-24T20:30:38",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3294.5,
+    "forPay": 2470.88
+  },
+  {
+    "saleID": "S900019",
+    "srid": "ord-100032",
+    "date": "2026-11-24T20:57:43",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3294.5,
+    "forPay": 2470.88
+  },
+  {
+    "saleID": "S900011",
+    "srid": "ord-100019",
+    "date": "2026-11-24T23:25:18",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900016",
+    "srid": "ord-100028",
+    "date": "2026-11-25T00:06:40",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900028",
+    "srid": "ord-100042",
+    "date": "2026-11-25T02:03:49",
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4944.5,
+    "forPay": 3708.38
+  },
+  {
+    "saleID": "S900004",
+    "srid": "ord-100009",
+    "date": "2026-11-25T02:28:43",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900009",
+    "srid": "ord-100017",
+    "date": "2026-11-25T02:58:12",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900054",
+    "srid": "ord-100076",
+    "date": "2026-11-25T03:03:25",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900047",
+    "srid": "ord-100067",
+    "date": "2026-11-25T07:58:03",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4218.5,
+    "forPay": 3163.88
+  },
+  {
+    "saleID": "S900014",
+    "srid": "ord-100024",
+    "date": "2026-11-25T07:59:31",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900034",
+    "srid": "ord-100049",
+    "date": "2026-11-25T08:30:23",
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3843.0,
+    "forPay": 2882.25
+  },
+  {
+    "saleID": "S900051",
+    "srid": "ord-100072",
+    "date": "2026-11-25T09:17:50",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900002",
+    "srid": "ord-100006",
+    "date": "2026-11-25T10:13:16",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900066",
+    "srid": "ord-100093",
+    "date": "2026-11-25T11:09:07",
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 6293.0,
+    "forPay": 4719.75
+  },
+  {
+    "saleID": "S900058",
+    "srid": "ord-100080",
+    "date": "2026-11-25T11:11:01",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3734.5,
+    "forPay": 2800.88
+  },
+  {
+    "saleID": "S900031",
+    "srid": "ord-100046",
+    "date": "2026-11-25T11:35:43",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 2744.5,
+    "forPay": 2058.38
+  },
+  {
+    "saleID": "S900035",
+    "srid": "ord-100050",
+    "date": "2026-11-25T14:19:12",
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3843.0,
+    "forPay": 2882.25
+  },
+  {
+    "saleID": "S900013",
+    "srid": "ord-100023",
+    "date": "2026-11-25T15:56:47",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4194.0,
+    "forPay": 3145.5
+  },
+  {
+    "saleID": "S900020",
+    "srid": "ord-100033",
+    "date": "2026-11-25T16:06:44",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4193.0,
+    "forPay": 3144.75
+  },
+  {
+    "saleID": "S900037",
+    "srid": "ord-100052",
+    "date": "2026-11-25T18:53:24",
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 5243.0,
+    "forPay": 3932.25
+  },
+  {
+    "saleID": "S900025",
+    "srid": "ord-100038",
+    "date": "2026-11-25T20:51:27",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3734.5,
+    "forPay": 2800.88
+  },
+  {
+    "saleID": "S900027",
+    "srid": "ord-100041",
+    "date": "2026-11-25T23:32:03",
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 5394.0,
+    "forPay": 4045.5
+  },
+  {
+    "saleID": "S900039",
+    "srid": "ord-100056",
+    "date": "2026-11-26T00:33:46",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3569.5,
+    "forPay": 2677.12
+  },
+  {
+    "saleID": "S900045",
+    "srid": "ord-100064",
+    "date": "2026-11-26T01:55:44",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3569.5,
+    "forPay": 2677.12
+  },
+  {
+    "saleID": "S900082",
+    "srid": "ord-100125",
+    "date": "2026-11-26T04:34:03",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4193.0,
+    "forPay": 3144.75
+  },
+  {
+    "saleID": "S900068",
+    "srid": "ord-100097",
+    "date": "2026-11-26T06:00:01",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 2744.5,
+    "forPay": 2058.38
+  },
+  {
+    "saleID": "S900048",
+    "srid": "ord-100068",
+    "date": "2026-11-26T06:39:57",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4543.0,
+    "forPay": 3407.25
+  },
+  {
+    "saleID": "S900003",
+    "srid": "ord-100008",
+    "date": "2026-11-26T08:29:30",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4543.0,
+    "forPay": 3407.25
+  },
+  {
+    "saleID": "S900067",
+    "srid": "ord-100096",
+    "date": "2026-11-26T09:52:55",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3243.5,
+    "forPay": 2432.62
+  },
+  {
+    "saleID": "S900060",
+    "srid": "ord-100084",
+    "date": "2026-11-26T09:53:02",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4074.0,
+    "forPay": 3055.5
+  },
+  {
+    "saleID": "S900038",
+    "srid": "ord-100053",
+    "date": "2026-11-26T10:28:34",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4218.5,
+    "forPay": 3163.88
+  },
+  {
+    "saleID": "S900012",
+    "srid": "ord-100021",
+    "date": "2026-11-26T11:47:25",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4543.5,
+    "forPay": 3407.62
+  },
+  {
+    "saleID": "S900085",
+    "srid": "ord-100128",
+    "date": "2026-11-26T12:56:38",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3734.5,
+    "forPay": 2800.88
+  },
+  {
+    "saleID": "S900044",
+    "srid": "ord-100062",
+    "date": "2026-11-26T15:18:06",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900059",
+    "srid": "ord-100083",
+    "date": "2026-11-26T15:25:53",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4753.0,
+    "forPay": 3564.75
+  },
+  {
+    "saleID": "S900008",
+    "srid": "ord-100016",
+    "date": "2026-11-26T15:35:43",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4543.5,
+    "forPay": 3407.62
+  },
+  {
+    "saleID": "S900015",
+    "srid": "ord-100026",
+    "date": "2026-11-26T17:01:52",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900006",
+    "srid": "ord-100012",
+    "date": "2026-11-26T19:44:17",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4218.5,
+    "forPay": 3163.88
+  },
+  {
+    "saleID": "S900063",
+    "srid": "ord-100087",
+    "date": "2026-11-26T20:37:26",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4753.0,
+    "forPay": 3564.75
+  },
+  {
+    "saleID": "S900092",
+    "srid": "ord-100136",
+    "date": "2026-11-26T20:41:17",
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4868.5,
+    "forPay": 3651.38
+  },
+  {
+    "saleID": "S900022",
+    "srid": "ord-100035",
+    "date": "2026-11-26T21:57:07",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3893.5,
+    "forPay": 2920.12
+  },
+  {
+    "saleID": "S900073",
+    "srid": "ord-100104",
+    "date": "2026-11-26T22:58:09",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4543.0,
+    "forPay": 3407.25
+  },
+  {
+    "saleID": "S900046",
+    "srid": "ord-100066",
+    "date": "2026-11-26T23:54:24",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4218.5,
+    "forPay": 3163.88
+  },
+  {
+    "saleID": "S900023",
+    "srid": "ord-100036",
+    "date": "2026-11-27T00:47:13",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3893.5,
+    "forPay": 2920.12
+  },
+  {
+    "saleID": "R900218",
+    "srid": "ord-100125",
+    "date": "2026-11-27T01:34:03",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": -4193.0,
+    "forPay": -3144.75
+  },
+  {
+    "saleID": "S900069",
+    "srid": "ord-100098",
+    "date": "2026-11-27T01:54:21",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3493.0,
+    "forPay": 2619.75
+  },
+  {
+    "saleID": "S900070",
+    "srid": "ord-100099",
+    "date": "2026-11-27T01:55:23",
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3568.5,
+    "forPay": 2676.38
+  },
+  {
+    "saleID": "S900093",
+    "srid": "ord-100137",
+    "date": "2026-11-27T04:17:01",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4543.0,
+    "forPay": 3407.25
+  },
+  {
+    "saleID": "S900119",
+    "srid": "ord-100180",
+    "date": "2026-11-27T05:55:07",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4753.0,
+    "forPay": 3564.75
+  },
+  {
+    "saleID": "R900220",
+    "srid": "ord-100137",
+    "date": "2026-11-27T06:17:01",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": -4543.0,
+    "forPay": -3407.25
+  },
+  {
+    "saleID": "R900220",
+    "srid": "ord-100137",
+    "date": "2026-11-27T06:17:01",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": -4543.0,
+    "forPay": -3407.25
+  },
+  {
+    "saleID": "S900040",
+    "srid": "ord-100057",
+    "date": "2026-11-27T06:43:29",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4218.5,
+    "forPay": 3163.88
+  },
+  {
+    "saleID": "S900071",
+    "srid": "ord-100102",
+    "date": "2026-11-27T08:11:00",
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4494.0,
+    "forPay": 3370.5
+  },
+  {
+    "saleID": "S900086",
+    "srid": "ord-100129",
+    "date": "2026-11-27T10:47:31",
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 5394.0,
+    "forPay": 4045.5
+  },
+  {
+    "saleID": "S900026",
+    "srid": "ord-100039",
+    "date": "2026-11-27T10:49:43",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4753.0,
+    "forPay": 3564.75
+  },
+  {
+    "saleID": "S900072",
+    "srid": "ord-100103",
+    "date": "2026-11-27T10:55:23",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900010",
+    "srid": "ord-100018",
+    "date": "2026-11-27T10:57:34",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900007",
+    "srid": "ord-100013",
+    "date": "2026-11-27T12:28:54",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900030",
+    "srid": "ord-100045",
+    "date": "2026-11-27T12:51:48",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 2994.0,
+    "forPay": 2245.5
+  },
+  {
+    "saleID": "S900032",
+    "srid": "ord-100047",
+    "date": "2026-11-27T13:35:39",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 2994.0,
+    "forPay": 2245.5
+  },
+  {
+    "saleID": "S900024",
+    "srid": "ord-100037",
+    "date": "2026-11-27T14:09:04",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3294.5,
+    "forPay": 2470.88
+  },
+  {
+    "saleID": "S900087",
+    "srid": "ord-100130",
+    "date": "2026-11-27T14:51:13",
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 5394.0,
+    "forPay": 4045.5
+  },
+  {
+    "saleID": "S900053",
+    "srid": "ord-100075",
+    "date": "2026-11-27T16:40:41",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900055",
+    "srid": "ord-100077",
+    "date": "2026-11-27T17:21:52",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900021",
+    "srid": "ord-100034",
+    "date": "2026-11-27T17:47:52",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3594.0,
+    "forPay": 2695.5
+  },
+  {
+    "saleID": "S900029",
+    "srid": "ord-100044",
+    "date": "2026-11-27T18:31:31",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 2994.0,
+    "forPay": 2245.5
+  },
+  {
+    "saleID": "S900120",
+    "srid": "ord-100187",
+    "date": "2026-11-27T20:34:48",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 2744.5,
+    "forPay": 2058.38
+  },
+  {
+    "saleID": "R900210",
+    "srid": "ord-100045",
+    "date": "2026-11-27T20:51:48",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": -2994.0,
+    "forPay": -2245.5
+  },
+  {
+    "saleID": "S900062",
+    "srid": "ord-100086",
+    "date": "2026-11-27T20:53:32",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4413.5,
+    "forPay": 3310.12
+  },
+  {
+    "saleID": "R900217",
+    "srid": "ord-100016",
+    "date": "2026-11-27T21:35:43",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": -4543.5,
+    "forPay": -3407.62
+  },
+  {
+    "saleID": "S900001",
+    "srid": "ord-100002",
+    "date": "2026-11-27T22:12:17",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900094",
+    "srid": "ord-100139",
+    "date": "2026-11-28T00:05:07",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900075",
+    "srid": "ord-100113",
+    "date": "2026-11-28T00:21:15",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900050",
+    "srid": "ord-100070",
+    "date": "2026-11-28T00:28:30",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4194.0,
+    "forPay": 3145.5
+  },
+  {
+    "saleID": "R900211",
+    "srid": "ord-100077",
+    "date": "2026-11-28T01:21:52",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": -3844.5,
+    "forPay": -2883.38
+  },
+  {
+    "saleID": "S900106",
+    "srid": "ord-100164",
+    "date": "2026-11-28T01:57:45",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900064",
+    "srid": "ord-100089",
+    "date": "2026-11-28T02:33:21",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4074.0,
+    "forPay": 3055.5
+  },
+  {
+    "saleID": "S900103",
+    "srid": "ord-100159",
+    "date": "2026-11-28T03:17:07",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900125",
+    "srid": "ord-100192",
+    "date": "2026-11-28T03:23:00",
+    "supplierArticle": "SH-DRS-SHIRT-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4119.5,
+    "forPay": 3089.62
+  },
+  {
+    "saleID": "S900102",
+    "srid": "ord-100158",
+    "date": "2026-11-28T07:27:13",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900049",
+    "srid": "ord-100069",
+    "date": "2026-11-28T08:50:12",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4194.0,
+    "forPay": 3145.5
+  },
+  {
+    "saleID": "S900065",
+    "srid": "ord-100090",
+    "date": "2026-11-28T09:36:46",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4753.0,
+    "forPay": 3564.75
+  },
+  {
+    "saleID": "S900077",
+    "srid": "ord-100116",
+    "date": "2026-11-28T09:39:44",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900076",
+    "srid": "ord-100114",
+    "date": "2026-11-28T12:19:33",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4543.5,
+    "forPay": 3407.62
+  },
+  {
+    "saleID": "S900090",
+    "srid": "ord-100133",
+    "date": "2026-11-28T12:24:04",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 2744.5,
+    "forPay": 2058.38
+  },
+  {
+    "saleID": "S900042",
+    "srid": "ord-100060",
+    "date": "2026-11-28T12:35:12",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4218.5,
+    "forPay": 3163.88
+  },
+  {
+    "saleID": "S900088",
+    "srid": "ord-100131",
+    "date": "2026-11-28T12:49:35",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3243.5,
+    "forPay": 2432.62
+  },
+  {
+    "saleID": "S900139",
+    "srid": "ord-100218",
+    "date": "2026-11-28T13:53:12",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3893.5,
+    "forPay": 2920.12
+  },
+  {
+    "saleID": "S900139",
+    "srid": "ord-100218",
+    "date": "2026-11-28T13:53:12",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3893.5,
+    "forPay": 2920.12
+  },
+  {
+    "saleID": "S900080",
+    "srid": "ord-100121",
+    "date": "2026-11-28T16:00:49",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3294.5,
+    "forPay": 2470.88
+  },
+  {
+    "saleID": "S900061",
+    "srid": "ord-100085",
+    "date": "2026-11-28T16:21:32",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4413.5,
+    "forPay": 3310.12
+  },
+  {
+    "saleID": "S900083",
+    "srid": "ord-100126",
+    "date": "2026-11-28T16:38:40",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3734.5,
+    "forPay": 2800.88
+  },
+  {
+    "saleID": "S900100",
+    "srid": "ord-100154",
+    "date": "2026-11-28T16:55:52",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900057",
+    "srid": "ord-100079",
+    "date": "2026-11-28T17:37:22",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3294.5,
+    "forPay": 2470.88
+  },
+  {
+    "saleID": "S900084",
+    "srid": "ord-100127",
+    "date": "2026-11-28T17:57:45",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4074.0,
+    "forPay": 3055.5
+  },
+  {
+    "saleID": "S900122",
+    "srid": "ord-100189",
+    "date": "2026-11-28T18:52:02",
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3568.5,
+    "forPay": 2676.38
+  },
+  {
+    "saleID": "S900105",
+    "srid": "ord-100162",
+    "date": "2026-11-28T19:55:29",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4543.5,
+    "forPay": 3407.62
+  },
+  {
+    "saleID": "S900095",
+    "srid": "ord-100142",
+    "date": "2026-11-28T20:48:34",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4543.0,
+    "forPay": 3407.25
+  },
+  {
+    "saleID": "S900043",
+    "srid": "ord-100061",
+    "date": "2026-11-28T21:04:46",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900041",
+    "srid": "ord-100059",
+    "date": "2026-11-28T23:33:10",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 4543.0,
+    "forPay": 3407.25
+  },
+  {
+    "saleID": "S900133",
+    "srid": "ord-100205",
+    "date": "2026-11-29T00:29:58",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4543.5,
+    "forPay": 3407.62
+  },
+  {
+    "saleID": "S900056",
+    "srid": "ord-100078",
+    "date": "2026-11-29T01:43:22",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3893.5,
+    "forPay": 2920.12
+  },
+  {
+    "saleID": "S900081",
+    "srid": "ord-100123",
+    "date": "2026-11-29T02:23:12",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3893.5,
+    "forPay": 2920.12
+  },
+  {
+    "saleID": "S900079",
+    "srid": "ord-100118",
+    "date": "2026-11-29T02:25:27",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900123",
+    "srid": "ord-100190",
+    "date": "2026-11-29T03:00:03",
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3843.0,
+    "forPay": 2882.25
+  },
+  {
+    "saleID": "R900215",
+    "srid": "ord-100139",
+    "date": "2026-11-29T03:05:07",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": -3894.0,
+    "forPay": -2920.5
+  },
+  {
+    "saleID": "R900214",
+    "srid": "ord-100114",
+    "date": "2026-11-29T03:19:33",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": -4543.5,
+    "forPay": -3407.62
+  },
+  {
+    "saleID": "S900078",
+    "srid": "ord-100117",
+    "date": "2026-11-29T04:16:27",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900113",
+    "srid": "ord-100172",
+    "date": "2026-11-29T04:29:34",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4193.0,
+    "forPay": 3144.75
+  },
+  {
+    "saleID": "S900112",
+    "srid": "ord-100171",
+    "date": "2026-11-29T04:40:36",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3294.5,
+    "forPay": 2470.88
+  },
+  {
+    "saleID": "R900207",
+    "srid": "ord-100162",
+    "date": "2026-11-29T04:55:29",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": -4543.5,
+    "forPay": -3407.62
+  },
+  {
+    "saleID": "S900052",
+    "srid": "ord-100073",
+    "date": "2026-11-29T04:58:15",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4543.5,
+    "forPay": 3407.62
+  },
+  {
+    "saleID": "S900170",
+    "srid": "ord-100263",
+    "date": "2026-11-29T05:37:05",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900144",
+    "srid": "ord-100225",
+    "date": "2026-11-29T06:48:27",
+    "supplierArticle": "SH-JKT-DENIM-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 5843.5,
+    "forPay": 4382.62
+  },
+  {
+    "saleID": "S900163",
+    "srid": "ord-100251",
+    "date": "2026-11-29T06:50:47",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900127",
+    "srid": "ord-100194",
+    "date": "2026-11-29T06:57:24",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900128",
+    "srid": "ord-100197",
+    "date": "2026-11-29T08:38:37",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900116",
+    "srid": "ord-100176",
+    "date": "2026-11-29T09:21:05",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 4753.0,
+    "forPay": 3564.75
+  },
+  {
+    "saleID": "S900111",
+    "srid": "ord-100170",
+    "date": "2026-11-29T09:52:03",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4193.0,
+    "forPay": 3144.75
+  },
+  {
+    "saleID": "S900099",
+    "srid": "ord-100152",
+    "date": "2026-11-29T10:13:42",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900134",
+    "srid": "ord-100207",
+    "date": "2026-11-29T11:21:56",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4893.0,
+    "forPay": 3669.75
+  },
+  {
+    "saleID": "S900173",
+    "srid": "ord-100270",
+    "date": "2026-11-29T11:22:40",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3294.5,
+    "forPay": 2470.88
+  },
+  {
+    "saleID": "S900104",
+    "srid": "ord-100161",
+    "date": "2026-11-29T11:59:35",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3844.5,
+    "forPay": 2883.38
+  },
+  {
+    "saleID": "S900176",
+    "srid": "ord-100277",
+    "date": "2026-11-29T12:49:01",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3734.5,
+    "forPay": 2800.88
+  },
+  {
+    "saleID": "S900179",
+    "srid": "ord-100284",
+    "date": "2026-11-29T13:23:27",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 2744.5,
+    "forPay": 2058.38
+  },
+  {
+    "saleID": "S900074",
+    "srid": "ord-100108",
+    "date": "2026-11-29T13:51:48",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3894.0,
+    "forPay": 2920.5
+  },
+  {
+    "saleID": "S900098",
+    "srid": "ord-100151",
+    "date": "2026-11-29T15:18:13",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 4194.0,
+    "forPay": 3145.5
+  },
+  {
+    "saleID": "S900091",
+    "srid": "ord-100134",
+    "date": "2026-11-29T15:31:46",
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3294.0,
+    "forPay": 2470.5
+  },
+  {
+    "saleID": "S900091",
+    "srid": "ord-100134",
+    "date": "2026-11-29T15:31:46",
+    "supplierArticle": "SH-TRS-CARGO-BEI",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3294.0,
+    "forPay": 2470.5
+  },
+  {
+    "saleID": "R900209",
+    "srid": "ord-100263",
+    "date": "2026-11-29T15:37:05",
+    "supplierArticle": "SH-JNS-WIDE-BLK",
+    "warehouseName": "Казань",
+    "priceWithDisc": -4893.0,
+    "forPay": -3669.75
+  },
+  {
+    "saleID": "S900110",
+    "srid": "ord-100169",
+    "date": "2026-11-29T16:06:54",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3893.5,
+    "forPay": 2920.12
+  },
+  {
+    "saleID": "S900089",
+    "srid": "ord-100132",
+    "date": "2026-11-29T18:06:51",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Краснодар",
+    "priceWithDisc": 3243.5,
+    "forPay": 2432.62
+  },
+  {
+    "saleID": "R900208",
+    "srid": "ord-100176",
+    "date": "2026-11-29T18:21:05",
+    "supplierArticle": "SH-JNS-FLARE-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": -4753.0,
+    "forPay": -3564.75
+  },
+  {
+    "saleID": "S900180",
+    "srid": "ord-100285",
+    "date": "2026-11-29T18:50:08",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 2994.0,
+    "forPay": 2245.5
+  },
+  {
+    "saleID": "S900107",
+    "srid": "ord-100165",
+    "date": "2026-11-29T19:27:22",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 3294.5,
+    "forPay": 2470.88
+  },
+  {
+    "saleID": "S900132",
+    "srid": "ord-100201",
+    "date": "2026-11-29T19:32:22",
+    "supplierArticle": "SH-JNS-STRAIGHT-BLU",
+    "warehouseName": "Казань",
+    "priceWithDisc": 3569.5,
+    "forPay": 2677.12
+  },
+  {
+    "saleID": "S900178",
+    "srid": "ord-100283",
+    "date": "2026-11-29T19:50:29",
+    "supplierArticle": "SH-SKR-MIDI-BLK",
+    "warehouseName": "Электросталь",
+    "priceWithDisc": 3493.0,
+    "forPay": 2619.75
+  },
+  {
+    "saleID": "S900137",
+    "srid": "ord-100212",
+    "date": "2026-11-29T22:04:28",
+    "supplierArticle": "SH-JNS-MOM-LBLU",
+    "warehouseName": "Коледино",
+    "priceWithDisc": 4193.0,
+    "forPay": 3144.75
+  }
+]

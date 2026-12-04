@@ -1,0 +1,9 @@
+[Unit]
+Description=WB weekly report and stock alert
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/wb-stock-report
+ExecStart=/usr/bin/docker compose run --rm report
